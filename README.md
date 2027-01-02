@@ -39,7 +39,7 @@ Value: recall@1 (a match within 2 database frames is correct).
 
 </details>
 
-KITTI Object has no second drive through a place, so the route and the change of conditions are synthetic. This says nothing about seasons, day and night or viewpoint changes of real routes.
+KITTI Object has no second drive through a place, so the route and the change of conditions are synthetic. This says nothing about seasons, day and night or viewpoint changes of real routes. Cause of the failure, checked with the same code on other photographs: without a condition change recall@1 is 0.98, with darker images 0.92, with the noise of this test added 0.37 and with the full dusk condition 0.05. The handcrafted words do not survive this condition change.
 
 ## Known failures - challengers welcome
 
